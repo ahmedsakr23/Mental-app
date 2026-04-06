@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تطبيق الحساب الذهني</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1>تطبيق الحساب الذهني</h1>
+      <p>اكتب ناتج كل عمود في الخانة الفارغة أسفل العمود، وسيظهر لك فورًا هل الإجابة صحيحة أم تحتاج إعادة المحاولة.</p>
+      <div class="note">هذه نسخة أولية مطابقة لصفحة واحدة من الملف المرفق وقابلة للتوسعة لباقي الصفحات بنفس الأسلوب.</div>
+    </header>
+
+    <section class="controls">
+      <button id="resetBtn">إعادة تعيين</button>
+      <button id="showAnswersBtn">إظهار/إخفاء الإجابات</button>
+      <div class="scoreBox">الإجابات الصحيحة: <span id="score">0</span> / <span id="total">0</span></div>
+    </section>
+
+    <main id="worksheets"></main>
+  </div>
+
+  <template id="worksheet-template">
+    <section class="worksheet-card">
+      <div class="worksheet-header">
+        <h2 class="worksheet-title"></h2>
+        <span class="worksheet-subtitle"></span>
+      </div>
+      <div class="tables"></div>
+    </section>
+  </template>
+
+  <template id="table-template">
+    <div class="table-card">
+      <div class="table-label"></div>
+      <table class="math-table">
+        <thead>
+          <tr class="headers"></tr>
+        </thead>
+        <tbody class="body-rows"></tbody>
+        <tfoot>
+          <tr class="answer-row"></tr>
+          <tr class="feedback-row"></tr>
+        </tfoot>
+      </table>
+    </div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
